@@ -59957,5 +59957,144 @@
         "SQL": 1
       }
     }
+  ],
+  "2026-12-08": [
+    {
+      "company": "OK",
+      "title": "OK leitar að kerfisstjóra á Sauðárkróki",
+      "technologies": {
+        "Microsoft 365": 1
+      }
+    },
+    {
+      "company": "Lucinity",
+      "title": "IT & Compliance Engineer",
+      "technologies": {
+        "Kubernetes": 1,
+        "Azure": 1,
+        "macOS": 1,
+        "AWS": 1
+      }
+    },
+    {
+      "company": "Hreyfill",
+      "title": "Kerfisstjóri",
+      "technologies": {
+        "JavaScript": 1,
+        "Windows": 1,
+        "Linux": 1,
+        "Java": 1,
+        "C++": 1,
+        "SQL": 1
+      }
+    },
+    {
+      "company": "Húnabyggð",
+      "title": "Umsjón með upplýsingatæknimálum Húnabyggðar ",
+      "technologies": {
+        "Microsoft 365": 1
+      }
+    },
+    {
+      "company": "Samtök atvinnulífsins",
+      "title": "Tækni- og þjónustufulltrúi Samtaka atvinnulífsins",
+      "technologies": {
+        "Microsoft 365": 1
+      }
+    },
+    {
+      "company": "JBT Marel",
+      "title": "Electronics Software Engineer ",
+      "technologies": {
+        "QA / Testing": 1,
+        "Linux": 1,
+        "C++": 1
+      }
+    },
+    {
+      "company": "Icelandair",
+      "title": "Information Security & Governance Specialist",
+      "technologies": {
+        "DevOps": 1
+      }
+    },
+    {
+      "company": "Five Degrees ehf.",
+      "title": "Sérfræðingur í kerfisstjórn og kerfisöryggi",
+      "technologies": {
+        "Active Directory": 1,
+        "Microsoft 365": 1,
+        "Windows": 1,
+        "DevOps": 1,
+        "Azure": 1
+      }
+    },
+    {
+      "company": "Advania",
+      "title": "Microsoft 365 sérfræðingur",
+      "technologies": {
+        "Microsoft 365": 1
+      }
+    },
+    {
+      "company": "Kvikna Medical ehf.",
+      "title": "Prófari (QA Tester)",
+      "technologies": {
+        "SQL": 1,
+        "QA / Testing": 1
+      }
+    },
+    {
+      "company": "Advania",
+      "title": "Sérfræðingur í notenda- og útstöðvaþjónustu á Sauðárkróki",
+      "technologies": {
+        "Active Directory": 1,
+        "Microsoft 365": 1,
+        "Windows": 1
+      }
+    },
+    {
+      "company": "Advania",
+      "title": "Sérfræðingur í notenda- og útstöðvarþjónustu á Vestfjörðum",
+      "technologies": {
+        "Active Directory": 1,
+        "Microsoft 365": 1,
+        "Windows": 1
+      }
+    },
+    {
+      "company": "Asana",
+      "title": "Staff Software Engineer, Query and Access Control",
+      "technologies": {
+        "Kubernetes": 1
+      }
+    },
+    {
+      "company": "Asana",
+      "title": "Backend Software Engineer",
+      "technologies": {
+        "TypeScript": 1,
+        "React": 1
+      }
+    },
+    {
+      "company": "Asana",
+      "title": "Senior Backend Software Engineer",
+      "technologies": {
+        "TypeScript": 1,
+        "React": 1
+      }
+    },
+    {
+      "company": "Skræða ehf",
+      "title": "Hugbúnaðarsérfræðingur",
+      "technologies": {
+        "Active Directory": 1,
+        "Microsoft 365": 1,
+        "Windows": 1,
+        "Linux": 1,
+        "SQL": 1
+      }
+    }
   ]
 }
